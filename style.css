@@ -1,0 +1,356 @@
+:root{
+    --primary:#37517E;
+    --text-md: 0.9rem;
+    --text-sm:0.7rem;
+}
+
+.text-md{
+    font-size: var(--text-md) !important;
+}
+.text-sm{
+    font-size: var(--text-sm) !important;
+}
+.bg-blue{
+    background-color: var(--primary) !important;
+}
+.text-blue{
+color: var(--primary) !important;
+}
+nav a{
+    color: white !important;
+    font-weight: 400px;
+    text-transform: capitalize;
+}
+.img-animate{
+    animation:up-down 1s infinite linear alternate-reverse;
+}
+@keyframes up-down {
+    from{
+        transform: translate(0);
+    }
+    to{
+        transform: translateY(-20px);
+    }
+}
+.b-image {
+filter: grayscale(100%);
+transition: all 0.6s ease-in-out;
+}   
+.b-image:hover{
+    filter: grayscale(0%);
+}
+.gray{
+    width: 150px;
+    height: 2px;
+    background-color: gray;
+    margin: auto;
+    position: relative;
+}
+.blue{
+    width: 60px;
+    height: 3px;
+    background-color: var(--bs-info);
+    margin: auto;
+    top: 50%;
+    left:50%;
+}
+.my-info-btn:hover{
+    color: white !important;
+}
+@media(max-width:992px){
+    .my-img{
+        margin: auto !important;
+    }
+
+    
+}
+.fixed-bg {
+  background: linear-gradient(
+      rgba(77, 109, 154, 0.5),   /* top color */
+      rgba(77, 109, 154, 0.5)    /* bottom color */
+    ),
+    url("https://bootstrapmade.com/content/demo/Arsha/assets/img/bg/bg-8.webp");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* ye fix karega scroll ke sath */}
+
+<>
+    .accordion-button {
+      background-color: #f8fafc;
+      color: #0d6efd;
+      font-weight: 600;
+    }
+    .accordion-button:not(.collapsed) {
+      background-color: #e9f7ff;
+      color: #0d6efd;
+      box-shadow: none;
+    }
+    .accordion-body {
+      color: #555;
+    }
+    .accordion-item {
+      border: none;
+      margin-bottom: 10px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.05);
+    }
+  .subscribe-box {
+      max-width: 500px;
+      margin: 100px auto;
+    }
+    .form-control {
+      border: 1px solid #46b5f9;
+      border-right: none;
+      border-radius: 50px 0 0 50px;
+      box-shadow: none;
+    }
+    .btn-subscribe {
+      border-radius: 0 50px 50px 0;
+      background-color: #46b5f9;
+      color: #fff;
+      font-weight: 600;
+      border: 1px solid #46b5f9;
+    }
+    .btn-subscribe:hover {
+      background-color: #2ea8f5;
+      color: #fff;
+    }
+    
+  .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 12px;
+  }
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  }
+         
+body {
+      background: #f8f9fa;
+    }
+
+    .contact {
+      padding: 40px 0;
+    }
+
+    .info-box, .contact-form {
+      background: #fff;
+      padding: 30px;
+      border-top: 2px solid #00a8e8;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      border-radius: 5px;
+      height: 100%;
+    }
+
+    .info-box i {
+      font-size: 32px;
+      color: #42baf9;
+      float: left;
+      width: 44px;
+      height: 44px;
+      background: #e7f5fb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      margin-right: 15px;
+    }
+
+    .info-box h4 {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0 0 5px 0;
+      padding: 0;
+    }
+
+    .info-box p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .map {
+      margin-top: 20px;
+      border: 1px solid #ddd;
+    }
+
+    .form-control {
+      border: 1px solid #00a8e8;
+      border-radius: 2px;
+      box-shadow: none;
+    }
+
+    .form-control:focus {
+      border-color: #00a8e8;
+      box-shadow: 0 0 5px rgba(0, 168, 232, 0.3);
+    }
+
+    .btn-send {
+      background: #42baf9;
+      color: #fff;
+      border: none;
+      border-radius: 50px;
+      padding: 8px 25px;
+      transition: all 0.3s ease;
+    }
+
+    .btn-send:hover {
+      background: #1fa8f0;
+    }
+     body {
+      background: #fff;
+    }
+
+    .newsletter {
+      background: #f8f9fc;
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .newsletter h4 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #2c4964;
+      margin-bottom: 10px;
+    }
+
+    .newsletter p {
+      color: #444;
+      margin-bottom: 30px;
+    }
+
+    .newsletter form {
+      margin: 0 auto;
+      background: #fff;
+      padding: 6px 10px;
+      border-radius: 50px;
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+      display: flex;
+      align-items: center;
+      max-width: 600px;
+    }
+
+    .newsletter form input[type="email"] {
+      border: none;
+      outline: none;
+      padding: 10px 15px;
+      width: 100%;
+      border-radius: 50px;
+      font-size: 16px;
+    }
+
+    .newsletter form button {
+      border: none;
+      background: #42baf9;
+      color: #fff;
+      padding: 10px 25px;
+      border-radius: 50px;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .newsletter form button:hover {
+      background: #1fa8f0;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    footer {
+      background: #f8f9fb;
+      padding: 40px 0 15px;
+      font-size: 13px;
+      color: #444;
+    }
+
+    .footer-container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 20px;
+    }
+
+    .footer-box {
+      flex: 1 1 220px;
+      margin: 10px;
+    }
+
+    .footer-box h3, .footer-box h4 {
+      color: #37517e;
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .footer-box p {
+      line-height: 1.6;
+    }
+
+    .footer-links ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-links ul li {
+      padding: 4px 0;
+    }
+
+    .footer-links ul li i {
+      color: #47b2e4;
+      font-size: 12px;
+      padding-right: 5px;
+    }
+
+    .footer-links ul li a {
+      color: #444;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .footer-links ul li a:hover {
+      color: #47b2e4;
+    }
+
+    .social-links a {
+      font-size: 14px;
+      display: inline-block;
+      color: #37517e;
+      border: 1px solid #ccc;
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      text-align: center;
+      line-height: 32px;
+      margin-right: 6px;
+      background: #fff;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      background: #47b2e4;
+      color: #fff;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 15px;
+      font-size: 12px;
+    }
+
+    .footer-bottom a {
+      color: #47b2e4;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .footer-box {
+        margin: 15px 0;
+      }
+    }
